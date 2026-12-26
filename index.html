@@ -5,11 +5,120 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Password Strength Research</title>
     <link rel="stylesheet" href="/css/style.css">
+    <script type="module" src="/js/script.js"></script>
 </head>
 <body>
+    <!--HEADER-->
+    <header class="header">
+<div class="logo">
+    PSR<span>.</span>
+</div>
 
-    <h1>Password Strength Research</h1>
-    <p>Our research project is starting!</p>
+<span class="header-label">Research Project 2026-2027</span>
+    </header>
+
+<!--MAIN CONTENT-->
+<section class="container">
+    <!--INTRODUCTION-->
+    <section class="intro"></section>
+
+    <span class="eyebrow">
+        PASSWORD SECURITY RESEARCH
+    </span>
+
+    <h1>
+        How strong is your password ?
+    </h1>
+
+    <p>
+        A compartive study between a self-developped
+         rule-based password checker and the zxcbn library.
+    </p>
+
+</section>
+<!--PASSWORD CHECKER-->
+<section class="checker">
+
+<div class="section-heading">
+    <h2>Password Checker</h2>
+    
+    <p>
+        Enter a fictional test password to compare both methods.
+    </p>
+</div>
+
+<!--INPUT-->
+<form id="passwordForm">
+    
+    <label for ="password">
+        Test password
+    </label>
+
+  <div class="input-group">
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter a fictional test password..."
+                        autocomplete="off"
+                        required
+                    >
+                    <button type="submit" id="analyzeBtn">
+                        Analyse
+                    </button>
+  </div>
+</form>
+
+<p class="notice">
+    For research purposes, use fictional test paswords only.
+    Never enter personal passwords.
+</p>
+
+<!--RESULTS-->
+<section class="results" aria-label ="Comparison results">
+
+    <!--CHEKER A -->
+    <article class="result-card">
+        
+        <span class="card-label">
+            CHECKER A
+        </span>
+
+        <h2>
+            Rule-based checker
+        </h2>
+        <p id="ruleResult" aria-live="polite">
+            Not analyzed yet.
+        </p>
+    </article>
+
+    <!--CHECKER B-->
+    <article class="result-card">
+
+        <span class="card-label">
+            CHECKER B
+        </span>
+
+        <h2>
+            zxcbn
+        </h2>
+        <p id="zxcbnResult" aria-live="polite">
+            Not analyzed yet.
+        </p>
+    </article>
+</section>
+
+<!--FOOTER -->
+<footer class="footer">
+<p>
+Password Strenghth Research 2026-2027
+</p>
+
+<p>
+Academic Research Prototype
+</p>
+</footer>   
+</main>
 
 </body>
 </html>
