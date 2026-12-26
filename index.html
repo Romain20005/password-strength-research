@@ -1,60 +1,81 @@
+
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Password Strength Research</title>
-    <link rel="stylesheet" href="/css/style.css">
-    <script type="module" src="/js/script.js"></script>
-</head>
-<body>
-    <!--HEADER-->
-    <header class="header">
-<div class="logo">
-    PSR<span>.</span>
-</div>
 
-<span class="header-label">Research Project 2026-2027</span>
+    <meta name="description"
+        content="A research project comparing rule-based password strength assessment with zxcvbn.">
+
+    <title>Password Strength Research</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+    <script type="module" src="/js/app.js"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            PSR<span>.</span>
+        </div>
+
+        <span class="header-label">
+            Research Project 2026–2027
+        </span>
+
     </header>
 
-<!--MAIN CONTENT-->
-<section class="container">
-    <!--INTRODUCTION-->
-    <section class="intro"></section>
 
-    <span class="eyebrow">
-        PASSWORD SECURITY RESEARCH
-    </span>
+    <!-- MAIN CONTENT -->
+    <main class="container">
 
-    <h1>
-        How strong is your password ?
-    </h1>
+        <!-- INTRODUCTION -->
+        <section class="intro">
 
-    <p>
-        A compartive study between a self-developped
-         rule-based password checker and the zxcbn library.
-    </p>
+            <span class="eyebrow">
+                PASSWORD SECURITY RESEARCH
+            </span>
 
-</section>
-<!--PASSWORD CHECKER-->
-<section class="checker">
+            <h1>
+                How strong is your password?
+            </h1>
 
-<div class="section-heading">
-    <h2>Password Checker</h2>
-    
-    <p>
-        Enter a fictional test password to compare both methods.
-    </p>
-</div>
+            <p>
+                A comparative study between a self-developed
+                rule-based password checker and the zxcvbn library.
+            </p>
 
-<!--INPUT-->
-<form id="passwordForm">
-    
-    <label for ="password">
-        Test password
-    </label>
+        </section>
 
-  <div class="input-group">
+
+        <!-- PASSWORD CHECKER -->
+        <section class="checker">
+
+            <div class="section-heading">
+
+                <h2>Password Checker</h2>
+
+                <p>
+                    Enter a fictional test password to compare both methods.
+                </p>
+
+            </div>
+
+
+            <!-- INPUT -->
+            <form id="passwordForm">
+
+                <label for="password">
+                    Test password
+                </label>
+
+                <div class="input-group">
 
                     <input
                         type="password"
@@ -63,62 +84,95 @@
                         autocomplete="off"
                         required
                     >
+
                     <button type="submit" id="analyzeBtn">
                         Analyse
                     </button>
-  </div>
-</form>
 
-<p class="notice">
-    For research purposes, use fictional test paswords only.
-    Never enter personal passwords.
-</p>
+                </div>
 
-<!--RESULTS-->
-<section class="results" aria-label ="Comparison results">
+            </form>
 
-    <!--CHEKER A -->
-    <article class="result-card">
-        
-        <span class="card-label">
-            CHECKER A
-        </span>
 
-        <h2>
-            Rule-based checker
-        </h2>
-        <p id="ruleResult" aria-live="polite">
-            Not analyzed yet.
-        </p>
-    </article>
+            <p class="notice">
+                For research purposes, use fictional test passwords only.
+                Never enter personal passwords.
+            </p>
 
-    <!--CHECKER B-->
-    <article class="result-card">
 
-        <span class="card-label">
-            CHECKER B
-        </span>
+            <!-- RESULTS -->
+            <section class="results" aria-label="Comparison results">
 
-        <h2>
-            zxcbn
-        </h2>
-        <p id="zxcbnResult" aria-live="polite">
-            Not analyzed yet.
-        </p>
-    </article>
-</section>
+                <!-- CHECKER A -->
+                <article class="result-card">
 
-<!--FOOTER -->
-<footer class="footer">
-<p>
-Password Strenghth Research 2026-2027
-</p>
+                    <span class="card-label">
+                        CHECKER A
+                    </span>
 
-<p>
-Academic Research Prototype
-</p>
-</footer>   
-</main>
+                    <h2>Rule-based checker</h2>
+
+                    <p id="ruleResult" aria-live="polite">
+                        Not analysed yet.
+                    </p>
+
+                </article>
+
+
+                <!-- CHECKER B -->
+                <article class="result-card">
+
+                    <span class="card-label">
+                        CHECKER B
+                    </span>
+
+                    <h2>zxcvbn</h2>
+
+                    <p id="zxcvbnResult" aria-live="polite">
+                        Not analysed yet.
+                    </p>
+
+                </article>
+
+            </section>
+
+        </section>
+
+
+        <!-- RESEARCH INFORMATION -->
+        <section class="research-info">
+
+            <h2>About this research</h2>
+
+            <p>
+                This project investigates how different password
+                strength assessment methods identify weak and
+                predictable passwords.
+            </p>
+
+            <p>
+                The results will be evaluated through a
+                reproducible test dataset and systematic comparison.
+            </p>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <p>
+                Password Strength Research · 2026–2027
+            </p>
+
+            <p>
+                Academic Research Prototype
+            </p>
+
+        </footer>
+
+    </main>
 
 </body>
+
 </html>
