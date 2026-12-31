@@ -73,17 +73,28 @@ export function analyzePasswordRules(password) {
         symbols: /[^\p{L}\p{N}\s]/u.test(password)
     };
 
-    // Count the number of character types
-    const characterTypeCount =
-        Object.values(characterTypes).filter(Boolean).length;
+   // Count the number of character types
+const characterTypeCount =
+    Object.values(characterTypes).filter(Boolean).length;
+
+// Calculate the length score
+let lengthScore = 0;
+
+if (length >= 16) {
+    lengthScore = 3;
+} else if (length >= 12) {
+    lengthScore = 2;
+} else if (length >= 8) {
+    lengthScore = 1;
+}
 
     // Return the analysis results
     return {
-        length,
-        isCommonPassword,
-        hasRepeatedCharacters,
-        hasSequentialPattern,
-        characterTypes,
-        characterTypeCount
-    };
+    length,
+    isCommonPassword,
+    hasRepeatedCharacters,
+    hasSequentialPattern,
+    characterTypes,
+    characterTypeCount
+};
 }
