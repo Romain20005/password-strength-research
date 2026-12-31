@@ -77,6 +77,9 @@ export function analyzePasswordRules(password) {
 const characterTypeCount =
     Object.values(characterTypes).filter(Boolean).length;
 
+    // Calculate the character variety score
+const varietyScore = characterTypeCount;
+
 // Calculate the length score
 let lengthScore = 0;
 
@@ -89,8 +92,10 @@ if (length >= 16) {
 }
 
     // Return the analysis results
-    return {
+   return {
     length,
+    lengthScore,
+    varietyScore,
     isCommonPassword,
     hasRepeatedCharacters,
     hasSequentialPattern,
